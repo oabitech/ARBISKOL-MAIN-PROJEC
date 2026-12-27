@@ -1,0 +1,189 @@
+/* General Style Basic Reset */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: white;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+h1, h2, h3, h4, h5, h6{
+  margin: 0;
+  padding: 0;
+}
+p {
+  margin: 0;
+  padding: 0;
+}
+
+footer {
+  margin: 0;
+  padding: 0;
+}
+
+/* Define global/custom property color variables */
+:root {
+  --color-primary: #808000;
+  --color-secondary: #000000;
+  --color-bg: #ffffff;
+  --accent: #dbdada;
+  /* Text color variables */
+  --color-text-primary: #ffffff;
+  --color-text-secondary:#171717;
+  --color-text-accent: #dbdbdb;
+  /* Typography variables */
+  --font-family-heading: "Playfair Display", sans-serif;
+  --font-family-subheading: "Montserrat", sans-serif;
+  --font-family-body: "Lato", sans-serif;
+  --font-size: 12px;
+}
+
+/* This is header section styles */
+header {
+   /* Sticky header position at the top */
+  height: 120px;
+  background-color: var(--color-bg);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-wrapper {
+  /* Display flexbox */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Left column styles */
+.brand-wrapper {
+  margin-left: 50px;
+}
+
+.brand-wrapper > .company-logo {
+ position: relative;
+}
+
+.brand-wrapper > .company-logo > img {
+  width: 80px;
+  margin-left: 0px;
+}
+
+.brand-wrapper > .company-logo > .company-name {
+  font-weight: 400;
+  font-size: 12px;
+  font-family: var(--font-family-subheading);
+  position: absolute;
+  width: 50px;
+  top: 60px;
+  left: 28px;
+  line-height: 1.5;
+}
+
+/* Center column styles */
+.social-medial-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.social-medial-wrapper > .instagram,
+.social-medial-wrapper > .whatsapp {
+  color: var(--color-text-secondary);
+  font-family: var(--font-family-subheading);
+  font-size: var(--font-size);
+  cursor: pointer;
+  transition: transform 0.1 ease;
+}
+
+/* .social-medial-wrapper > .instagram {
+  color: #000000;
+} */
+
+.social-medial-wrapper > .instagram:hover,
+.social-medial-wrapper > .whatsapp:hover {
+  color: var(--color-text-secondary);
+}
+
+.social-medial-wrapper > .instagram:active,
+.social-medial-wrapper > .whatsapp:active {
+  color: var(--color-text-accent);
+}
+
+/* .instagram {
+  color: var(--color-text-secondary);
+  font-family: var(--font-family-subheading);
+  cursor: pointer;
+  transition: transform 0.1 ease;
+} */
+
+/* Left column styles */
+.nav-wrapper > .nav-links-wrapper {
+  /* background-color: var(--color-bg); */
+  display: flex;
+  height: 50px;
+  align-items: end;
+  gap: 10px;
+  margin-right: 10px;
+}
+
+.nav-link a {
+  text-decoration: none;
+  color: var(--color-text-secondary);
+  font-family: var(--font-family-subheading);
+  font-size: var(--font-size);
+  cursor: pointer;
+  transition: transform 0.1 ease;
+}
+
+.nav-link a:hover {
+  text-decoration: underline;
+  color: var(--color-text-accent);
+}
+
+.nav-link a:active {
+  color: var(--color-text-accent);
+  transform: scale(0.96);
+}
+
+footer {
+  height: 120px;
+  margin: 0px;
+  background-color: var(--color-secondary);
+}
+
+footer p {
+  font-family: var(--font-family-subheading);
+  color: var(--color-text-accent);
+  font-size: 16px;
+  text-align: center;
+}
+
+@media (max-width: 960px) {
+  .header-wrapper {
+    height: auto;
+    min-height: 180px;
+    padding: 20px 24px;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px 28px;
+  }
+
+  .brand-wrapper {
+    margin-left: 0;
+  }
+
+  .nav-wrapper {
+    flex: 1 1 100%;
+  }
+
+  .nav-wrapper > .nav-links-wrapper {
+    height: auto;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    margin-right: 0;
+  }
+}
