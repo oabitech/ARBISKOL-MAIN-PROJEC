@@ -26,16 +26,21 @@ footer {
   --color-primary: #808000;
   --color-secondary: #000000;
   --color-bg: #ffffff;
-  --accent: #dbdada;
+  --color-accent: #f4f1f1;
   /* Text color variables */
   --color-text-primary: #ffffff;
   --color-text-secondary:#171717;
-  --color-text-accent: #dbdbdb;
+  --color-text-accent: #8e8d8d;
   /* Typography variables */
   --font-family-heading: "Playfair Display", sans-serif;
   --font-family-subheading: "Montserrat", sans-serif;
   --font-family-body: "Lato", sans-serif;
-  --font-size: 12px;
+  --font-size-12: 12px;
+  --font-size-16: 16px;
+  --font-size-24: 24px;
+  --font-size-33: 32px;
+  --font-size-36: 36px;
+  --font-size-48: 48px;
 }
 
 /* This is header section styles */
@@ -69,7 +74,7 @@ header {
   margin-left: 0px;
 }
 
-.brand-wrapper > .company-logo > .company-name {
+.brand-wrapper > .company-logo > .company-name p{
   font-weight: 400;
   font-size: 12px;
   font-family: var(--font-family-subheading);
@@ -78,6 +83,7 @@ header {
   top: 60px;
   left: 28px;
   line-height: 1.5;
+  color: var(--color-text-secondary);
 }
 
 /* Center column styles */
@@ -110,14 +116,7 @@ header {
   color: var(--color-text-accent);
 }
 
-/* .instagram {
-  color: var(--color-text-secondary);
-  font-family: var(--font-family-subheading);
-  cursor: pointer;
-  transition: transform 0.1 ease;
-} */
-
-/* Left column styles */
+/* Right column styles */
 .nav-wrapper > .nav-links-wrapper {
   /* background-color: var(--color-bg); */
   display: flex;
@@ -131,7 +130,7 @@ header {
   text-decoration: none;
   color: var(--color-text-secondary);
   font-family: var(--font-family-subheading);
-  font-size: var(--font-size);
+  font-size: var(--font-size-16);
   cursor: pointer;
   transition: transform 0.1 ease;
 }
@@ -146,17 +145,62 @@ header {
   transform: scale(0.96);
 }
 
-footer {
-  height: 120px;
-  margin: 0px;
-  background-color: var(--color-secondary);
+.footer-nav-wrapper .nav-wrapper a {
+  margin-right: 30px;
+  color: var(--color-text-primary);
 }
 
-footer p {
+footer {
+  margin-left: 50px;
+  margin-bottom: 20px;
+  background-color: var(--color-secondary);
+  color: var(--color-text-primary);
+}
+
+.copyright-text {
+  height: 30px;
+  /* background-color: blanchedalmond; */
+}
+
+.copyright-text p {
   font-family: var(--font-family-subheading);
-  color: var(--color-text-accent);
+  color: var(--color-text-primary);
   font-size: 16px;
-  text-align: center;
+  text-align: start;
+  vertical-align: middle;
+  margin-left: 50px;
+  margin-top: 30px;
+}
+
+.footer-brand-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-company-name p {
+  color: var(--color-text-primary);
+  font-family: var(--font-family-subheading);
+  font-weight: 400;
+  font-size: 12px;
+  position: absolute;
+  width: 50px;
+  top: 62px;
+  left: 24px;
+  line-height: 1.5;
+}
+
+.footer-paragraph {
+  font-family: var(--font-family-subheading);
+  font-size: 16px;
+  color: var(--color-text-primary);
+  margin-top: 0px;
+  margin-left: 50px;
+}
+
+.footer-paragraph span {
+  display: block;
+  margin-top: 5px;
 }
 
 @media (max-width: 960px) {
